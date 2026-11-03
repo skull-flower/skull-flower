@@ -5,7 +5,7 @@ I do NOT rp ! sorry
 
 ‧˚꒰🍨꒱ discord : mammoneyyyyy ₊˚⋆
 
-![](https://komarev.com/ghpvc/?username=skull-flower&label=born+to+die&color=yellow)
+![](https://komarev.com/ghpvc/?username=skull-flower&label=born+to+die&color=blue)
 
 ⋆ ˚｡🎱⋆ ˚｡ next cons!! : ??? (poland) with niko/ami<3  ⋆ ˚｡🎱⋆ ˚｡
 
