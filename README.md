@@ -42,7 +42,6 @@ MY STRAWPAGE IS BEST VIEWED ON PC chuu~ ♥ ──★ ˙🍙 ̟ !!
 【﻿♟️ ＴＨＩＮ　ＩＣＥ ♟️】
 ● 𝗔𝘀𝗸𝗶𝗻𝗴 𝗺𝗲 𝗾𝘂𝗲𝘀𝘁𝗶𝗼𝗻𝘀 𝗮𝗯𝗼𝘂𝘁 𝗺𝘆 𝗽𝗲𝗿𝘀𝗼𝗻𝗮𝗹 𝗹𝗶𝗳𝗲, 𝗼𝗿 𝗷𝘂𝘀𝘁 𝗮𝘀𝗸𝗶𝗻𝗴 𝘀𝗼𝗺𝗲𝘁𝗵𝗶𝗻𝗴 𝗻𝗼𝗻-𝘀𝘁𝗼𝗽 𝘄𝗵𝗲𝗻 𝗶𝗺 𝘃𝗶𝘀𝗶𝗯𝗹𝘆 𝘂𝗻𝗰𝗼𝗺𝗳𝗼𝗿𝘁𝗮𝗯𝗹𝗲.
 ● 𝗧𝗛𝗢𝗦𝗘 𝗚𝗲𝗻𝘀𝗵𝗶𝗻 𝗜𝗺𝗽𝗮𝗰𝘁 𝗳𝗮𝗻𝘀.. 𝗺𝗲 𝗽𝗲𝗿𝘀𝗼𝗻𝗮𝗹𝗹𝘆 𝗶 𝗽𝗹𝗮𝘆 𝗴𝗲𝗻𝘀𝗵𝗶𝗻 𝘁𝗼𝗼 𝘀𝗼 𝗶𝗳 𝘁𝗵𝗲𝗿𝗲𝘀 𝗮𝗻𝘆 𝗰𝗼𝗼𝗹 𝗽𝗲𝗼𝗽𝗹𝗲 𝗼𝘂𝘁 𝘁𝗵𝗲𝗿𝗲 𝗽𝗹𝗮𝘆𝗶𝗻𝗴 𝗶𝘁 𝗵𝗺𝘂!
-● 𝗙𝗡𝗔𝗙 𝗿𝗲𝗹𝗮𝘁𝗲𝗱 𝘀𝗵𝗶𝗽𝘀...
 ● 𝗦𝗲𝗹𝗳-𝗱𝗶𝗮𝗴𝗻𝗼𝘀𝗶𝗻𝗴 𝗽𝗲𝗼𝗽𝗹𝗲.
 ● 𝗥𝗲𝗺𝗲𝗺𝗯𝗲𝗿 𝗶𝘁𝘀 𝘁𝗵𝗶𝗻 𝗶𝗰𝗲 𝗮𝗻𝗱 𝘆'𝗮𝗹𝗹 𝗖𝗔𝗡 𝗶𝗻𝘁𝗲𝗿𝗮𝗰𝘁 𝘄𝗶𝘁𝗵 𝗺𝗲
 ● cashew (blush blush) and Levi, Mammon (OM) doubles KINDLY iwc pls! (unless friends) :D.
@@ -60,7 +59,6 @@ MY STRAWPAGE IS BEST VIEWED ON PC chuu~ ♥ ──★ ˙🍙 ̟ !!
 ♟️🎹【﻿ＳＯＭＥＴＨＩＮＧ　ＡＢＯＵＴ　ＭＥ　ＢＥＦＯＲＥ　ＩＮＴＥＲＡＣＴＩＮＧ】🎹♟️
 ● 𝗜 𝗵𝗮𝘃𝗲 𝘀𝗲𝘃𝗲𝗿𝗲 𝘀𝗼𝗰𝗶𝗮𝗹 𝗮𝗻𝘅𝗶𝗲𝘁𝘆, i do get nervous VERY very fast and may slow resp, please bear and be patient with me lovelies! ^^''
 ● I'm also offtab or playing games most of the time, pls whisper if noresp! and oomfies stop telling me ur too anxious to int with me i assure you i love you and IM SCARED TOO so the chances ill int first are VERY mild
-● 𝗶 𝘂𝘀𝗲 𝘁𝗵𝗲 𝗿𝘂𝗹𝗲 𝗶𝗳 𝘆𝗼𝘂 𝘄𝗮𝗻𝗻𝗮 𝗯𝗲 𝘁𝗿𝗲𝗮𝘁𝗲𝗱 𝗻𝗶𝗰𝗲, 𝘁𝗿𝗲𝗮𝘁 𝘁𝗵𝗲𝗺 𝗻𝗶𝗰𝗲 𝘁𝗼𝗼. 𝘀𝗼 𝗽𝗹𝗲𝗮𝘀𝗲 𝗼𝗻𝗹𝘆 𝗳𝗿𝗶𝗲𝗻𝗱𝗹𝘆 𝗶𝗻𝘁𝗲𝗿𝗮𝗰𝘁𝗶𝗼𝗻𝘀!
 ● 𝗜𝗪𝗖 𝗺𝗼𝘀𝘁𝗹𝘆 𝘁𝗵𝗼𝘂𝗴𝗵.
 ​ please dont pressure me into keeping up the conversations, im so bad at it :(( i'll talk more once im comfortable. i am a great listener though,!
 
